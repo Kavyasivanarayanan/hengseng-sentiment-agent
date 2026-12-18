@@ -1,0 +1,26 @@
+ticker,asset,source,timestamp,text,likes,views,reposts,followers,data_mode,sentiment,date
+0005.HK,HSBC Holdings,LIHKG,2026-12-17 11:57:38.401998+00:00,Tencent earnings outlook looks positive,45,1200,15,2100,SYNTHETIC DEMO,0.5574,2026-12-17
+0005.HK,HSBC Holdings,Telegram,2026-12-16 11:57:38.401998+00:00,Hong Kong tech stocks may rally,28,700,9,950,SYNTHETIC DEMO,0.0,2026-12-16
+0005.HK,HSBC Holdings,LIHKG,2026-12-15 11:57:38.401998+00:00,Concerned about market volatility and selling pressure,12,350,4,500,SYNTHETIC DEMO,-0.296,2026-12-15
+0005.HK,HSBC Holdings,Telegram,2026-12-14 11:57:38.401998+00:00,Company growth and revenue outlook seem strong,36,900,12,1500,SYNTHETIC DEMO,0.7096,2026-12-14
+0005.HK,HSBC Holdings,LIHKG,2026-12-13 11:57:38.401998+00:00,Stock price may fall after weak news,8,210,2,320,SYNTHETIC DEMO,-0.4404,2026-12-13
+0700.HK,Tencent,LIHKG,2026-12-17 11:57:38.401998+00:00,Tencent earnings outlook looks positive,45,1200,15,2100,SYNTHETIC DEMO,0.5574,2026-12-17
+0700.HK,Tencent,Telegram,2026-12-16 11:57:38.401998+00:00,Hong Kong tech stocks may rally,28,700,9,950,SYNTHETIC DEMO,0.0,2026-12-16
+0700.HK,Tencent,LIHKG,2026-12-15 11:57:38.401998+00:00,Concerned about market volatility and selling pressure,12,350,4,500,SYNTHETIC DEMO,-0.296,2026-12-15
+0700.HK,Tencent,Telegram,2026-12-14 11:57:38.401998+00:00,Company growth and revenue outlook seem strong,36,900,12,1500,SYNTHETIC DEMO,0.7096,2026-12-14
+0700.HK,Tencent,LIHKG,2026-12-13 11:57:38.401998+00:00,Stock price may fall after weak news,8,210,2,320,SYNTHETIC DEMO,-0.4404,2026-12-13
+9988.HK,Alibaba,LIHKG,2026-12-17 11:57:38.403369+00:00,Tencent earnings outlook looks positive,45,1200,15,2100,SYNTHETIC DEMO,0.5574,2026-12-17
+9988.HK,Alibaba,Telegram,2026-12-16 11:57:38.403369+00:00,Hong Kong tech stocks may rally,28,700,9,950,SYNTHETIC DEMO,0.0,2026-12-16
+9988.HK,Alibaba,LIHKG,2026-12-15 11:57:38.403369+00:00,Concerned about market volatility and selling pressure,12,350,4,500,SYNTHETIC DEMO,-0.296,2026-12-15
+9988.HK,Alibaba,Telegram,2026-12-14 11:57:38.403369+00:00,Company growth and revenue outlook seem strong,36,900,12,1500,SYNTHETIC DEMO,0.7096,2026-12-14
+9988.HK,Alibaba,LIHKG,2026-12-13 11:57:38.403369+00:00,Stock price may fall after weak news,8,210,2,320,SYNTHETIC DEMO,-0.4404,2026-12-13
+3690.HK,Meituan,LIHKG,2026-12-17 11:57:38.403369+00:00,Tencent earnings outlook looks positive,45,1200,15,2100,SYNTHETIC DEMO,0.5574,2026-12-17
+3690.HK,Meituan,Telegram,2026-12-16 11:57:38.403369+00:00,Hong Kong tech stocks may rally,28,700,9,950,SYNTHETIC DEMO,0.0,2026-12-16
+3690.HK,Meituan,LIHKG,2026-12-15 11:57:38.403369+00:00,Concerned about market volatility and selling pressure,12,350,4,500,SYNTHETIC DEMO,-0.296,2026-12-15
+3690.HK,Meituan,Telegram,2026-12-14 11:57:38.403369+00:00,Company growth and revenue outlook seem strong,36,900,12,1500,SYNTHETIC DEMO,0.7096,2026-12-14
+3690.HK,Meituan,LIHKG,2026-12-13 11:57:38.403369+00:00,Stock price may fall after weak news,8,210,2,320,SYNTHETIC DEMO,-0.4404,2026-12-13
+1810.HK,Xiaomi,LIHKG,2026-12-17 11:57:38.403369+00:00,Tencent earnings outlook looks positive,45,1200,15,2100,SYNTHETIC DEMO,0.5574,2026-12-17
+1810.HK,Xiaomi,Telegram,2026-12-16 11:57:38.403369+00:00,Hong Kong tech stocks may rally,28,700,9,950,SYNTHETIC DEMO,0.0,2026-12-16
+1810.HK,Xiaomi,LIHKG,2026-12-15 11:57:38.403369+00:00,Concerned about market volatility and selling pressure,12,350,4,500,SYNTHETIC DEMO,-0.296,2026-12-15
+1810.HK,Xiaomi,Telegram,2026-12-14 11:57:38.403369+00:00,Company growth and revenue outlook seem strong,36,900,12,1500,SYNTHETIC DEMO,0.7096,2026-12-14
+1810.HK,Xiaomi,LIHKG,2026-12-13 11:57:38.403369+00:00,Stock price may fall after weak news,8,210,2,320,SYNTHETIC DEMO,-0.4404,2026-12-13
